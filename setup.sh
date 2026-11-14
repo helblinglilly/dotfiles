@@ -18,6 +18,9 @@ EOF
     echo "=== Copying ~/.gitconfig ==="
     cp -f ~/.utility/dotfiles/git/.gitconfig ~/.gitconfig
 
+    echo "=== Enable long-press for Umlauts ==="
+    defaults write -g ApplePressAndHoldEnabled -bool true
+
     echo "=== Migrating Zed settings ===="
     chmod +x ~/.utility/dotfiles/zed/setup.sh
     ./zed/setup.sh
