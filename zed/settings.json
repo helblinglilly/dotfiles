@@ -203,6 +203,9 @@
     ],
     "Dockerfile": [
       "Dockerfile*"
+    ],
+    "Markdown": [
+      "*.mdx"
     ]
   },
   "lsp": {
